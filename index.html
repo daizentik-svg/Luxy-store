@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b19">
+  <meta name="description" content="LUXY COMPANY accompagne vos idées : conception web, applications et solutions numériques sur mesure.">
+  <title>LUXY COMPANY — Imaginons votre prochain projet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#accueil" aria-label="LUXY COMPANY, accueil">
+      <span class="brand-mark">L</span><span>LUXY <b>COMPANY</b></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#services">Services</a><a href="#process">Notre méthode</a><a href="#projets">Proposer un projet</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème" title="Changer de thème">☼</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow">LE DIGITAL, AUTREMENT</p>
+        <h1>VOUS IMAGINEZ.<br><span>NOUS DONNONS VIE.</span></h1>
+        <p class="hero-copy">Vous avez une idée, un projet ou un défi numérique ? LUXY COMPANY vous accompagne pour le transformer en une solution concrète, moderne et efficace.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#projets">Présenter mon projet <span>→</span></a>
+          <a class="button button-outline" href="#services">Découvrir nos services</a>
+        </div>
+        <div class="hero-tags"><span>✦ Créativité</span><span>✦ Technologie</span><span>✦ Ambition</span></div>
+      </div>
+      <div class="hero-note"><span class="note-dot"></span> Des idées ambitieuses. Des solutions utiles.</div>
+    </section>
+
+    <section class="section intro">
+      <p class="eyebrow">BIENVENUE CHEZ LUXY COMPANY</p>
+      <h2>Votre idée mérite<br><span>de devenir réelle.</span></h2>
+      <p class="section-lead">Nous travaillons avec les particuliers, entrepreneurs, associations et entreprises qui souhaitent faire avancer leurs idées grâce au numérique.</p>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading">
+        <div><p class="eyebrow">CE QUE NOUS POUVONS FAIRE</p><h2>Des solutions pensées<br>pour <span>vos objectifs.</span></h2></div>
+        <p>Du premier croquis à la mise en ligne, nous vous aidons à choisir la bonne approche et à construire quelque chose d'utile.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">⌘</div><h3>Sites web</h3><p>Sites vitrines, portfolios, plateformes et pages professionnelles adaptés à votre activité.</p><span class="card-index">01 / WEB</span></article>
+        <article class="service-card"><div class="service-icon">▦</div><h3>Applications</h3><p>Outils web et applications pour simplifier vos tâches et améliorer vos services.</p><span class="card-index">02 / APP</span></article>
+        <article class="service-card"><div class="service-icon">✳</div><h3>Design & identité</h3><p>Une présence visuelle cohérente : maquettes, interfaces et identité numérique.</p><span class="card-index">03 / DESIGN</span></article>
+        <article class="service-card"><div class="service-icon">↗</div><h3>Conseil & accompagnement</h3><p>Clarification de votre idée, choix techniques et accompagnement à chaque étape.</p><span class="card-index">04 / CONSEIL</span></article>
+      </div>
+    </section>
+
+    <section class="process-band" id="process">
+      <div class="section process-inner">
+        <p class="eyebrow">SIMPLE, CLAIR ET COLLABORATIF</p>
+        <h2>De votre idée à<br><span>une solution concrète.</span></h2>
+        <div class="steps">
+          <div class="step"><b>01</b><h3>Vous nous expliquez</h3><p>Présentez votre idée, vos besoins et ce que vous souhaitez accomplir.</p></div>
+          <div class="step"><b>02</b><h3>Nous étudions</h3><p>Nous échangeons avec vous pour comprendre le besoin et proposer une approche.</p></div>
+          <div class="step"><b>03</b><h3>Nous construisons</h3><p>Nous avançons étape par étape avec une communication claire.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section project-section" id="projets">
+      <div class="project-copy">
+        <p class="eyebrow">ET SI ON EN PARLAIT ?</p>
+        <h2>Parlez-nous de<br><span>votre projet.</span></h2>
+        <p>Décrivez-nous votre idée, même si elle n'est pas encore totalement définie. Chaque projet commence par une conversation.</p>
+        <div class="contact-points"><span>✦ Réponse personnalisée</span><span>✦ Étude de votre besoin</span><span>✦ Proposition adaptée</span></div>
+      </div>
+      <form class="project-form" id="projectForm">
+        <div class="form-title"><h3>Présenter un projet</h3><p>Les champs marqués * sont obligatoires.</p></div>
+        <label>Votre nom *<input name="name" type="text" placeholder="Ex. : Aïcha Koné" required></label>
+        <div class="form-row">
+          <label>Votre e-mail *<input name="email" type="email" placeholder="vous@exemple.com" required></label>
+          <label>Téléphone<input name="phone" type="tel" placeholder="+225 ..."></label>
+        </div>
+        <label>Type de projet *
+          <select name="type" required>
+            <option value="">Choisissez une catégorie</option><option>Site web</option><option>Application</option><option>Design / identité visuelle</option><option>Conseil / autre</option>
+          </select>
+        </label>
+        <label>Votre budget estimé
+          <select name="budget"><option value="">Je ne sais pas encore</option><option>Moins de 100 000 FCFA</option><option>100 000 – 300 000 FCFA</option><option>300 000 – 700 000 FCFA</option><option>700 000 FCFA et plus</option></select>
+        </label>
+        <label>Parlez-nous de votre idée *<textarea name="details" rows="5" placeholder="Quel problème souhaitez-vous résoudre ? Qu'aimeriez-vous créer ?" required></textarea></label>
+        <button class="button button-primary submit-button" type="submit">Envoyer ma demande <span>→</span></button>
+        <p class="form-feedback" id="formFeedback" role="status"></p>
+        <p class="form-hint">La demande sera préparée dans votre application e-mail. Vous pourrez la vérifier avant l'envoi.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#accueil"><span class="brand-mark">L</span><span>LUXY <b>COMPANY</b></span></a>
+    <p>Vos idées. Notre savoir-faire. Un avenir numérique.</p>
+    <span>© <span id="year"></span> LUXY COMPANY. Tous droits réservés.</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
